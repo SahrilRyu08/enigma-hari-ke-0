@@ -1,13 +1,10 @@
-# enigma hari ke 0 
+# enigma hari ke 0 — Docs
 
 Serial semi-detektif — naskah 50 bab.
 
-## Getting Started
-- Clone & jalankan sesuai arketipe di bawah.
-- Lisensi: Apache-2.0.
+## Struktur
+- `docs/`: naskah, ADR, roadmap
+- `README.md`: ringkas proyek
 
-## Roadmap
-- [ ] Draft arsitektur
-- [ ] MVP
-- [ ] Observability & CI
-- [ ] Release 0.1.0
+## Mulai
+Tulis dokumen di `docs/`. Rilis via GitHub Pages (opsional).
